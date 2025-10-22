@@ -1,0 +1,53 @@
+{
+    "name": "@cloudflare/react-native-webrtc",
+    "version": "125.0.2",
+    "description": "Cloudflare's WebRTC for React Native",
+    "main": "lib/commonjs/index.js",
+    "author": "Cloudflare",
+    "homepage": "https://realtime.cloudflare.com",
+    "module": "lib/module/index.js",
+    "types": "lib/typescript/index.d.ts",
+    "files": [
+        "lib",
+        "android",
+        "ios",
+        "macos",
+        "cpp",
+        "plugin",
+        "app.plugin.js",
+        "react-native-webrtc.podspec",
+        "!android/build",
+        "!ios/build",
+        "!macos/build",
+        "!**/__tests__",
+        "!**/__fixtures__",
+        "!**/__mocks__"
+    ],
+    "bugs": {
+        "url": "https://realtime.cloudflare.com/issues"
+    },
+    "private": false,
+    "dependencies": {
+        "base64-js": "1.5.1",
+        "debug": "4.3.4",
+        "event-target-shim": "6.0.2",
+        "expo-build-properties": "*"
+    },
+    "keywords": [
+        "react-component",
+        "react-native",
+        "ios",
+        "android",
+        "webrtc"
+    ],
+    "peerDependencies": {
+        "react-native": ">=0.60.0"
+    },
+    "publishConfig": {
+        "access": "public",
+        "tag": "latest"
+    },
+    "scripts": {
+        "postpublish": "mv package.json.bak package.json"
+    }
+}
